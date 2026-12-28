@@ -1,0 +1,202 @@
+* {
+    border: none;
+    border-radius: 13px;
+    font-family: "Hack Nerd Font", monospace;
+    font-size: 15px;
+}
+
+window#waybar {
+    background: transparent;
+    color: @base05;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    margin: 5px 4px 0 4px;
+}
+
+/* Общий фон таблеток */
+#power,
+#workspaces,
+#tray,
+#custom-lyrics,
+#custom-wallpaper,
+#mixer,
+#pulseaudio-slider,
+#language,
+#date {
+    background: alpha(@base01, 0.55);
+}
+
+/* Слева */
+#custom-appmenuicon {
+    font-size: 23px;
+    color: @base0A;
+    padding: 1px 14px 1px 12px;
+}
+
+#power {
+    border-radius: 13px 0 0 13px;
+}
+
+#custom-suspend,
+#custom-reboot,
+#custom-poweroff {
+    padding: 1px 10px;
+    color: @base05;
+}
+
+#custom-suspend:hover,
+#custom-reboot:hover,
+#custom-poweroff:hover {
+    background: @base02;
+    color: @base08;
+}
+
+#workspaces {
+    border-radius: 0 13px 13px 0;
+    padding: 0 6px 0 0;
+}
+
+#workspaces button {
+    padding: 0 5px;
+    background: transparent;
+    color: @base03;
+    transition: all 0.3s ease-in-out;
+}
+
+#workspaces button.active {
+    background: @base02;
+    color: @base0A;
+    min-width: 34px;
+}
+
+#workspaces button:hover {
+    color: @base08;
+}
+
+#tray {
+    padding: 1px 10px;
+    margin-left: 8px;
+}
+
+#tray image {
+    color: @base0A;
+    -gtk-icon-style: symbolic;
+    opacity: 1;
+}
+
+#tray > widget:hover {
+    background: @base02;
+}
+
+#tray > widget:hover image {
+    opacity: 1;
+}
+
+#tray > .passive {
+    -gtk-icon-effect: dim;
+}
+
+#tray > .needs-attention {
+    -gtk-icon-effect: highlight;
+    color: @base08;
+}
+
+/* Центр */
+#custom-lyrics {
+    color: @base0A;
+    padding: 1px 12px;
+}
+
+/* Справа */
+#custom-wallpaper {
+    color: @base0A;
+    padding: 1px 16px 1px 10px;
+    margin-right: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+#custom-wallpaper:hover {
+    background: @base02;
+    color: @base08;
+}
+
+#mixer {
+    border-radius: 13px 0 0 13px;
+}
+
+#pulseaudio {
+    padding: 1px 8px 1px 14px;
+}
+
+#pulseaudio.muted {
+    color: @base08;
+}
+
+#custom-app0,
+#custom-app1,
+#custom-app2,
+#custom-app3 {
+    padding: 1px 8px;
+    color: @base05;
+}
+
+#custom-app0.muted,
+#custom-app1.muted,
+#custom-app2.muted,
+#custom-app3.muted {
+    color: @base08;
+}
+
+/* Ползунок громкости */
+#pulseaudio-slider {
+    border-radius: 0;
+    padding: 0 10px 0 4px;
+}
+
+#pulseaudio-slider slider {
+    min-width: 0;
+    min-height: 0;
+    opacity: 0;
+    background: transparent;
+    box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+    min-width: 60px;
+    min-height: 8px;
+    border-radius: 13px;
+    background: @base02;
+    transition: all 0.3s ease-in-out;
+}
+
+#pulseaudio-slider:hover trough {
+    min-width: 160px;
+}
+
+#pulseaudio-slider highlight {
+    border-radius: 13px;
+    background: @base0A;
+}
+
+#language {
+    border-radius: 0 13px 13px 0;
+    padding: 1px 12px;
+}
+
+#date {
+    border-radius: 13px;
+    margin-left: 8px;
+}
+
+#clock {
+    padding: 1px 12px;
+    font-weight: bold;
+}
+
+#custom-week {
+    padding: 1px 4px;
+}
