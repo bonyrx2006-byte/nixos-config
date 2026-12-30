@@ -28,6 +28,31 @@
         workspace = "special:magic silent";
       }
       {
+        name = "quattro-special";
+        match.class = "(?i).*quattro.*";
+        workspace = "special:vpn silent";
+      }
+      {
+        name = "steam-games-workspace";
+        match.class = "steam";
+        workspace = "name:games silent";
+      }
+      {
+        # всё, кроме главного окна Steam, делаем плавающим
+        name = "steam-popups-float";
+        match = {
+          class = "steam";
+          title = "negative:^Steam$";
+        };
+        float = true;
+      }
+      {
+        name = "games-fullscreen";
+        match.class = "(steam_app_.*|gamescope)";
+        workspace = "name:games";
+        fullscreen = true;
+      }
+      {
         name = "suppress-maximize";
         match.class = ".*";
         suppress_event = "maximize";

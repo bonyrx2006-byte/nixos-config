@@ -25,10 +25,12 @@
     ./cmatrix.nix
     ./aula.nix
 
+
     ./libreoffice.nix
 
     ./opencode.nix
-
+    ./claude-code.nix
+#   ./english-word.nix
     ./rmpc.nix
 
     ./nowplaying.nix

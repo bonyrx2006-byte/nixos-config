@@ -41,6 +41,14 @@ in
       (mkBind ''mainMod .. " + S"'' ''hl.dsp.workspace.toggle_special("magic")'')
       (mkBind ''mainMod .. " + SHIFT + S"'' ''hl.dsp.window.move({ workspace = "special:magic" })'')
 
+      # Пространство для VPN
+      (mkBind ''mainMod .. " + W"'' ''hl.dsp.workspace.toggle_special("vpn")'')
+      (mkBind ''mainMod .. " + SHIFT + W"'' ''hl.dsp.window.move({ workspace = "special:vpn" })'')
+
+      # Игровое пространство
+      (mkBind ''mainMod .. " + A"'' ''hl.dsp.focus({ workspace = "name:games" })'')
+      (mkBind ''mainMod .. " + SHIFT + A"'' ''hl.dsp.window.move({ workspace = "name:games" })'')
+
       # Workspace scroll
       (mkBind ''mainMod .. " + mouse_down"'' ''hl.dsp.focus({ workspace = "e+1" })'')
       (mkBind ''mainMod .. " + mouse_up"'' ''hl.dsp.focus({ workspace = "e-1" })'')

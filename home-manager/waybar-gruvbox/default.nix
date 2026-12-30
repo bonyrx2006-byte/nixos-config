@@ -111,6 +111,7 @@ in
         modules-center = [ "custom/lyrics" ];
         modules-right = [
           # "custom/wallpaper"  # кнопка обоев временно отключена
+          "wlr/taskbar"
           "group/mixer"
           "pulseaudio/slider"
           "hyprland/language"
@@ -166,6 +167,7 @@ in
             "9" = "愛";
             "10" = "そ";
             "11" = "う";
+            "games" = icon "f11b";   # новая строка
           };
         };
 
@@ -179,6 +181,15 @@ in
             "vesktop" = "${trayIcon "f1ff"}";
             "steam" = "${trayIcon "f1b6"}";
           };
+        };
+
+        # Значки запущенных программ: клик переключает на окно
+        "wlr/taskbar" = {
+          format = "{icon}";
+          icon-size = 18;
+          tooltip-format = "{title}";
+          on-click = "activate";
+          on-click-middle = "close";
         };
 
         "custom/lyrics" = {

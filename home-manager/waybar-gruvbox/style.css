@@ -23,6 +23,7 @@ window#waybar {
 #tray,
 #custom-lyrics,
 #custom-wallpaper,
+#taskbar,
 #mixer,
 #pulseaudio-slider,
 #language,
@@ -122,6 +123,30 @@ window#waybar {
 #custom-wallpaper:hover {
     background: @base02;
     color: @base08;
+}
+
+/* Запущенные программы */
+#taskbar {
+    border-radius: 13px;
+    padding: 1px 6px;
+    margin-right: 8px;
+}
+
+#taskbar button {
+    padding: 0 6px;
+    background: transparent;
+}
+
+#taskbar button.active,
+#taskbar button:hover {
+    background: @base02;
+}
+
+/* Без открытых окон таблетка не видна */
+#taskbar.empty {
+    background: transparent;
+    padding: 0;
+    margin: 0;
 }
 
 #mixer {
